@@ -2238,8 +2238,7 @@
                 <platform>steam</platform>
                 <theme>steam</theme>
                 </system>
-                <system>
-	</system>
+                
 	<system>
 		<name>stv</name>
 		<fullname>Sega Titan Video Game System</fullname>

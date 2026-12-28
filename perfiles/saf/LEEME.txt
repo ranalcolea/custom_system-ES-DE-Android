@@ -1,7 +1,7 @@
 ES-DE personalizado - perfil RetroArch SAF
 
 Incluye el catálogo personalizado reparado, sin eliminar emuladores ni alternativas.
-133 reglas de emulador, 224 sistemas definidos + 1 bloque vacío original, 963 comandos.
+133 reglas de emulador, 224 sistemas definidos, 963 comandos.
 551 comandos RetroArch adaptados según la regla oficial %EXTRA_ROM%=%ROMSAF%.
 543 coinciden con comandos oficiales completos (por plantilla exacta, incluso en otro sistema);
 8 son alternativas personalizadas a las que se aplica la misma regla general.
