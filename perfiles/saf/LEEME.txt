@@ -1,0 +1,21 @@
+ES-DE personalizado - perfil RetroArch SAF
+
+Incluye el catálogo personalizado reparado, sin eliminar emuladores ni alternativas.
+133 reglas de emulador, 224 sistemas definidos + 1 bloque vacío original, 963 comandos.
+551 comandos RetroArch adaptados según la regla oficial %EXTRA_ROM%=%ROMSAF%.
+543 coinciden con comandos oficiales completos (por plantilla exacta, incluso en otro sistema);
+8 son alternativas personalizadas a las que se aplica la misma regla general.
+1 ya usaba SAF; 2 no reciben ROM. No se modifican los demás emuladores.
+Se conservan rutas, nombres, núcleos, filtros y orden. No garantiza que cada core esté instalado.
+
+USO: cierra ES-DE, conserva una copia de los dos XML actuales y copia los dos XML
+de este ZIP a ES-DE/custom_systems/ con sus nombres originales.
+El perfil SAF está pensado para RetroArch en modo SAF (por ejemplo, edición Google Play).
+En RetroArch, concede acceso a las carpetas de los sistemas que utilices; activa
+Use RetroArch in SAF mode en Other settings de ES-DE. Reinicia y prueba un juego.
+Si usas RetroArch normal o no funciona, vuelve a los XML del ZIP reparado anterior.
+No instales es_systems_saf.xml como tercer archivo: ES-DE lee el es_systems.xml personalizado.
+
+Validación estática realizada; no se ha probado en el teléfono ni se han comprobado
+los permisos/cores de cada emulador instalado.
+Referencia: https://gitlab.com/es-de/emulationstation-de/-/blob/master/resources/systems/android/es_systems_saf.xml
